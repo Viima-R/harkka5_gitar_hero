@@ -1,0 +1,3 @@
+- copy:
+    dest: /tmp/hello-github
+    content: "Hello github!\n"

@@ -1,2 +1,6 @@
 # harkka5_gitar_hero
 SUNSHINE
+
+lisätään diibadaabaa README.md tiedostoon!
+
+sdfgpfsgspgspgspogkpsokgopskgspokgsopkgspokgspokgsopkgspokfgopskgopgfkoksfgok
